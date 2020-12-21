@@ -31,3 +31,11 @@ OpenOCD provides a GDB server. You can use the OpenOCD GDB server to debug micro
 __Instrumentation Trace Macrocell__ (ITM) is a communication protocol (on top of SWD) that can used to send messages from the microcontroller to the debugging host. This communication is _one-way_.
 
 ITM uses frames, similar to Ethernet frames. Each frame has a header and variable length payload. OpenOCD can receive frames and write them to files without parsing. `itmdump` is a tool for parsing the contents of raw ITM data.
+
+---
+
+A __register__ is a specific memory location on a microcontroller that is used to interface with peripherals.
+
+One type of peripheral is _General Purpose I/O_ (GPIO). A register may map to a set of GPIO _pins_. GPIO pins are usually grouped into _ports_, which 16 pins in each port.
+
+A __register block__ is a contiguous block of registers. Each peripheral usually has an associated register block.
