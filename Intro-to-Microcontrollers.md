@@ -1,5 +1,3 @@
-# Intro to Microcontrollers
-
 A microcontroller is a single chip that contains a CPU, RAM, persistent storage, and peripherals for exchanging data with it's environment. Microcontrollers are characterized by the following properties:
 
 - Contains program memory for holding it's single program for execution.
