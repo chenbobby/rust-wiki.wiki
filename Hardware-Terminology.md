@@ -25,3 +25,9 @@ __ST-LINK__ is a part of the STM32F3xx board that is used for debugging. It acts
 __OpenOCD__ (Open On-Chip Debugger) is software that is used to debug microcontrollers that expose a debugging protocol like SWD or JTAG. Along with debugging, OpenOCD can flash programs onto a chip's program memory. When starting up OpenOCD, you may need to specify the expected target chip (e.g. STM32F3xx) and the USB proxy (e.g. ST-LINK).
 
 OpenOCD provides a GDB server. You can use the OpenOCD GDB server to debug microcontroller programs by opening another terminal, starting the GDB shell, and connecting to the server.
+
+---
+
+__Instrumentation Trace Macrocell__ (ITM) is a communication protocol (on top of SWD) that can used to send messages from the microcontroller to the debugging host. This communication is _one-way_.
+
+ITM uses frames, similar to Ethernet frames. Each frame has a header and variable length payload. OpenOCD can receive frames and write them to files without parsing. `itmdump` is a tool for parsing the contents of raw ITM data.
