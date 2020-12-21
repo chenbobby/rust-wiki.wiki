@@ -31,3 +31,7 @@ In some cases, a microcontroller can still be customized with peripherals, but o
 ## Microcontrollers vs. Systems on a Chip (SoC)
 
 A system on a chip (SoC) lives in a category between general purpose computers and microcontrollers. A microcontroller may be a component on an SoC, and the SoC may contain other integrated components like GPUs, WiFi modules, and other peripherals.
+
+## Microcontrollers vs. Microprocessors
+
+A microprocessor is a component in a microcontroller. A microcontroller integrates one or more microprocessors with RAM, program memory, and other peripherals.
