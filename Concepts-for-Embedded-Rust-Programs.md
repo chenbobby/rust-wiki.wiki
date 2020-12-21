@@ -7,3 +7,11 @@
 ---
 
 `cortex-m-rt` is a Rust crate the contains startup code (e.g. an entry point attribute) and a runtime for Cortex-M microcontrollers. Rust programs that use the entry point from `cortex-m-rt` require Cargo configuration that specifies the program's memory layout for the Cortex-M target device. If this Cargo configuration is not present, then the linking process may fail.
+
+---
+
+Writing to registers is how microcontroller programs interface with peripherals. Some people may say that _this is the embodiment of side effects_.
+
+Consider an example where a program writes to a register twice, once with the value `1` and then with the value `2`. The Rust compiler may optimize your code in `release` mode, and only produce assembly instructions to write the value `2`. This is not the intended behavior because we are relying on side effects.
+
+To overcome these optimizations while still using optimizations from the Rust compiler, you should use "volatile" operations. These can be found in the crate `core::ptr`.
